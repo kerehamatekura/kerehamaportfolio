@@ -1,0 +1,219 @@
+body {
+  font-family: 'Cambo', serif;
+
+}
+
+h1  { 
+  font-family: 'Special Gothic Expanded One', sans-serif;
+  font-size: 128px;
+  text-align: center;
+  line-height: 110%;
+}
+
+h2  { 
+  font-family: 'Special Gothic Expanded One', sans-serif;
+  font-size: 48px;
+  text-align: center;
+  line-height: 110%;
+}
+
+p {
+  display: flex;
+  font-family: 'Cambo', serif;
+  font-size: 24px;
+  text-align: center;
+  line-height: 145%;
+  opacity: 0.55;
+  max-width: 1152px;
+  margin: 0 auto;
+}
+.btn {
+  font-family: 'Cambo', serif;
+}
+
+.hero-text {
+  gap: 1px;
+  display: flex;
+align-items: center;  
+flex-direction: column;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+.hero {
+display: flex;
+align-items: center;  
+flex-direction: column;
+gap: 48px;
+padding: 120px 64px;  
+margin-bottom: 140px;
+}
+
+.btn {
+  border-radius: 12px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 59px;
+  font-size: 24px;
+  border: none;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: #000;
+  border: 1px solid #000;
+  width: 350px;
+}
+
+.btn-primary {
+  background: #000;
+  color: #fff;
+  border: 1px solid #000;
+  width: 179px;
+}
+
+.about-photos {
+  display: grid;
+  grid-template-columns: repeat(4, 305px);
+  justify-content: center;
+  gap: 16px;
+
+  margin-top: 32px;
+  
+}
+
+.about-photos img {
+  object-fit:cover;
+  width: 305px;
+  height: 410px;
+  border-radius: 12px;
+
+}
+
+.project-card p {
+  font-size: 18px;
+  text-align: left;
+  opacity: 0.55;
+  font-family: 'Cambo', serif;
+  display: block;
+  margin: 0;
+}
+  
+
+.projects {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 120px 64px;  
+}
+h3 {
+  font-family: 'Special Gothic Expanded One', sans-serif;
+  font-size: 24px;
+  text-align: left;
+  line-height: 110%;
+  margin-bottom: 8px;
+}
+
+.project-card:last-child {
+  grid-column: 1 / -1;
+
+}
+
+.project-card img {
+  width: 100%;
+  height: 348px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.project-cards {
+
+  display: grid;
+  grid-template-columns: 388px 732px;
+  gap: 24px 32px;
+}
+
+.project-card a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.awards-card {
+  display:flex;
+  width: 800px;
+  height: 193px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.awards-card img {
+  width: 160px;
+  height: 193px;
+  object-fit: cover;
+  border-radius: 16px 0 0 16px;
+margin-right: 10px;
+  
+}
+
+.awards-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 120px 64px;  
+}
+
+.awards-text {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.awards-text a {
+  font-size: 16px;
+  text-align: left;
+  font-family: 'Cambo', serif;
+  font-weight: bold;
+  margin-top: 40px;
+  text-decoration: none;
+  color: #000;
+  
+}
+
+.awards-text p {
+  font-size: 16px;
+  text-align: left;
+  opacity: 0.55;
+  font-family: 'Cambo', serif;
+  display: block;
+  margin: 0;
+}
+
+.closing-buttons .btn {
+  font-family: 'Special Gothic Expanded One', serif;
+  width: 451px;
+  height: 70px;
+  padding: 16px 12px;
+  font-size: 32px;
+  white-space: nowrap;
+  text-decoration: none;
+  gap: 8px;
+  margin-top: 12px;
+ 
+}
+
+.closing-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+ padding-top:20px; 
+ padding-bottom: 120px;
+}
+
